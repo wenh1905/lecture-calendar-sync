@@ -2797,30 +2797,29 @@ DESCRIPTION:主讲人: 苏珊娜·宾坦雅 欧洲核子研究中心\n\n
 LOCATION:科学馆/322
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:AI智能体时代的理论科研与教学
-DTSTART;TZID=Asia/Shanghai:20261203T163000
-DTEND;TZID=Asia/Shanghai:20261203T180000
-UID:1737fb93f20a9c834e953d810f38742a@reportautocal
-DESCRIPTION:主讲人: 王一 香港科技大学\n\n报告回顾AI参与
- 理论物理研究的进展，介绍如何利用Codex等智能体持续开
- 展研究，并展示Agentic Research Copilot在宇宙对撞机强混合
- 问题中的应用，涵盖文献调研、选题、解析推导、数值
- 验算与论文撰写；同时探讨AI时代的物理教学与能力培养
- 。
-LOCATION:物理楼/天行报告厅
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Strong-Field Physics Meets Quantum Light
 DTSTART;TZID=Asia/Shanghai:20261203T090000
 DTEND;TZID=Asia/Shanghai:20261203T103000
 UID:10398799110692452d5baf5976459b2a@reportautocal
 DESCRIPTION:主讲人: Marcelo F. Ciappina 广东以色列理工学院\n\n
- 报告围绕强场物理与量子光的交叉展开，讨论强激光驱
- 动原子、固体和纳米结构中的电子超快动力学，以及高
- 次谐波、阈上电离和阿秒脉冲产生。重点从“物质如何
- 影响光”的反向视角，介绍量子化驱动场导致的光场耗
- 散、量子态改变及非经典光驱动效应，并探讨其在量子
- 技术中的应用。
+ 报告讨论强场物理与量子光的结合：将驱动激光视为量
+ 子对象，研究光场量子涨落对电子动力学及高次谐波、
+ 阈上电离等过程的影响，并介绍气体与固体高次谐波、
+ 椭圆偏振光驱动及可计算的随机量子光学方法。
 LOCATION:物理楼/W105
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AI智能体时代的理论科研与教学
+DTSTART;TZID=Asia/Shanghai:20261203T163000
+DTEND;TZID=Asia/Shanghai:20261203T180000
+UID:1737fb93f20a9c834e953d810f38742a@reportautocal
+DESCRIPTION:主讲人: 王一 香港科技大学\n\n报告回顾AI参与
+ 理论研究的进展，介绍如何利用Codex等智能体持续开展研
+ 究，并展示为理论物理开发的Agentic Research Copilot（ARC）
+ 在宇宙对撞机强混合问题中的应用，涵盖文献调研、选
+ 题、解析推导、数值验算与论文撰写。同时结合教学实
+ 践，探讨AI时代学生能力培养及AI辅助教学资源提升教学
+ 效果。
+LOCATION:物理楼/天行报告厅
 END:VEVENT
 END:VCALENDAR
