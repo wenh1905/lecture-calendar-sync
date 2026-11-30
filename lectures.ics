@@ -2822,4 +2822,31 @@ DESCRIPTION:主讲人: 王一 香港科技大学\n\n报告回顾AI参与
  效果。
 LOCATION:物理楼/天行报告厅
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:量子信息、物质与技术前沿研讨会
+DTSTART;TZID=Asia/Shanghai:20261204T093000
+DTEND;TZID=Asia/Shanghai:20261204T110000
+UID:668d964b2506c76ace5cad0f87287e2d@reportautocal
+DESCRIPTION:主讲人: 多位知名专家学者 待定\n\n研讨会围绕
+ 量子信息、量子物质与量子技术的前沿进展展开，邀请
+ 多位知名专家学者作学术报告，并组织交流研讨。会议
+ 于12月4日上午开始，12月5日继续举行，欢迎感兴趣的同
+ 学报名参会。
+LOCATION:科学馆/104
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Microcausality Bounds on Dispersion Laws
+DTSTART;TZID=Asia/Shanghai:20261203T140000
+DTEND;TZID=Asia/Shanghai:20261203T153000
+UID:8ab47f69fea757bc61e94716199561d0@reportautocal
+DESCRIPTION:主讲人: Warin Patrick McBlain 意大利的里雅斯特国
+ 际高等研究学校（SISSA）\n\n讲座探讨洛伦兹对称性自发
+ 破缺时微因果性如何保持，并推出推迟两点函数的解析
+ 性。报告研究Goldstone玻色子色散关系，在树级无耗散情
+ 形下以“典型实函数”给出高阶导数算符Wilson系数随声
+ 速变化的双侧约束，并用超流、介质中光、强磁场Euler-He
+ isenberg理论及色味锁定夸克物质检验，最后讨论对宇宙学
+ EFT of Inflation的意义。
+LOCATION:物理楼/W260
+END:VEVENT
 END:VCALENDAR
