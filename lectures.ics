@@ -2827,11 +2827,10 @@ SUMMARY:量子信息、物质与技术前沿研讨会
 DTSTART;TZID=Asia/Shanghai:20261204T093000
 DTEND;TZID=Asia/Shanghai:20261204T110000
 UID:668d964b2506c76ace5cad0f87287e2d@reportautocal
-DESCRIPTION:主讲人: 待定\n\n清华大学物理系举办量子信息
- 、物质与技术前沿研讨会，邀请多位专家学者围绕量子
- 信息、量子物质与量子技术的前沿进展作学术报告。报
- 告集中在12月4日上午和12月5日，地点为科学馆104室，需
- 报名参会。
+DESCRIPTION:主讲人: 未提供\n\n研讨会围绕量子信息、量子
+ 物质与量子技术的前沿进展展开，邀请多位知名专家学
+ 者作学术报告。学术报告集中在12月4日上午和12月5日，
+ 旨在促进相关领域学术交流与讨论。
 LOCATION:科学馆/104
 END:VEVENT
 BEGIN:VEVENT
@@ -2839,13 +2838,14 @@ SUMMARY:Microcausality Bounds on Dispersion Laws
 DTSTART;TZID=Asia/Shanghai:20261203T140000
 DTEND;TZID=Asia/Shanghai:20261203T153000
 UID:8ab47f69fea757bc61e94716199561d0@reportautocal
-DESCRIPTION:主讲人: Warin Patrick McBlain 意大利国际高等研究
- 学院（SISSA）\n\n讲座探讨洛伦兹对称性自发破缺下微因
- 果性对Goldstone色散关系的约束，证明推迟两点函数的解
- 析性，并在树级无耗散假设下用“典型实函数”给出高
- 阶导数算符Wilson系数的双侧界，以超流、介质中光、强
- 磁场Euler-Heisenberg理论及色夸克物质检验，并讨论对宇宙
- 学暴胀有效场论的意义。
+DESCRIPTION:主讲人: Warin Patrick McBlain 国际高等研究学校（SI
+ SSA）\n\n报告探讨洛伦兹对称性自发破缺后微因果性仍然
+ 成立，并由此推出推迟两点函数的解析性。讲座研究Golds
+ tone玻色子色散关系，在树级无耗散情形下用“典型实函
+ 数”表示，从而给出高阶导数算子Wilson系数随声速变化
+ 的双边限制，并用超流、介质中光、强磁场Euler-Heisenberg
+ 理论及色味锁定夸克物质检验，最后讨论对暴胀有效场
+ 论和宇宙学的影响。
 LOCATION:物理楼/W260
 END:VEVENT
 END:VCALENDAR
