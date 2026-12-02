@@ -2809,20 +2809,6 @@ DESCRIPTION:主讲人: Marcelo F. Ciappina 广东以色列理工学院\n\n
 LOCATION:物理楼/W105
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:AI智能体时代的理论科研与教学
-DTSTART;TZID=Asia/Shanghai:20261203T163000
-DTEND;TZID=Asia/Shanghai:20261203T180000
-UID:1737fb93f20a9c834e953d810f38742a@reportautocal
-DESCRIPTION:主讲人: 王一 香港科技大学\n\n报告回顾AI参与
- 理论研究的进展，介绍如何利用Codex等智能体持续开展研
- 究，并展示为理论物理开发的Agentic Research Copilot（ARC）
- 在宇宙对撞机强混合问题中的应用，涵盖文献调研、选
- 题、解析推导、数值验算与论文撰写。同时结合教学实
- 践，探讨AI时代学生能力培养及AI辅助教学资源提升教学
- 效果。
-LOCATION:物理楼/天行报告厅
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:量子信息、物质与技术前沿研讨会
 DTSTART;TZID=Asia/Shanghai:20261204T093000
 DTEND;TZID=Asia/Shanghai:20261204T110000
@@ -2847,5 +2833,18 @@ DESCRIPTION:主讲人: Warin Patrick McBlain 国际高等研究学校（SI
  理论及色味锁定夸克物质检验，最后讨论对暴胀有效场
  论和宇宙学的影响。
 LOCATION:物理楼/W260
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AI智能体时代的理论科研与教学
+DTSTART;TZID=Asia/Shanghai:20261203T163000
+DTEND;TZID=Asia/Shanghai:20261203T180000
+UID:1737fb93f20a9c834e953d810f38742a@reportautocal
+DESCRIPTION:主讲人: 王一 香港科技大学\n\n报告回顾AI参与
+ 理论物理研究的进展，介绍如何利用Codex等智能体持续开
+ 展研究；展示为理论物理开发的Agentic Research Copilot（ARC
+ ），以宇宙对撞机强混合问题为例说明文献调研、解析
+ 推导、数值验算与论文撰写中的协作；并探讨AI时代教学
+ 与能力培养。
+LOCATION:物理楼/天行报告厅
 END:VEVENT
 END:VCALENDAR
