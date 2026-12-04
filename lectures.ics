@@ -2853,9 +2853,9 @@ DTSTART;TZID=Asia/Shanghai:20261209T140000
 DTEND;TZID=Asia/Shanghai:20261209T153000
 UID:4d1ce531bc36df731a10bb21050cf61f@reportautocal
 DESCRIPTION:主讲人: 武琰涛 中科院物理所\n\n报告回顾OpenAI
- 于2026年10月2日给出的矩阵乘法复杂度上界证明，说明其
- 复杂度至多为O(N^9/4)，并从三阶张量键维趋于无穷时的渐
- 近张量秩角度介绍这一结果。
-LOCATION:高等研究院/322
+ 于2026年10月2日给出的矩阵乘法复杂度上界证明，说明矩
+ 阵乘法复杂度至多为O(N^{9/4})。该结果涉及三腿张量的渐
+ 近张量秩，并讨论其键维趋于无穷时的行为。
+LOCATION:杨振宁高等研究院/322
 END:VEVENT
 END:VCALENDAR
