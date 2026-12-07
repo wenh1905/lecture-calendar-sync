@@ -2863,11 +2863,11 @@ SUMMARY:量子信息物理前沿研讨会
 DTSTART;TZID=Asia/Shanghai:20261211T092000
 DTEND;TZID=Asia/Shanghai:20261211T105000
 UID:76830733cae0ecd3b11f3e2ea60e1fee@reportautocal
-DESCRIPTION:主讲人: 多位知名专家学者\n\n研讨会邀请多位
- 知名专家学者，围绕量子信息、量子物质与量子技术的
- 前沿进展作学术报告，促进学术交流与合作。会议于12月
- 11日上午9:20开始，12月12日继续举行，地点为清华大学科
- 学馆104室，欢迎感兴趣师生报名参会。
+DESCRIPTION:主讲人: 多位专家学者\n\n清华大学物理系举办
+ 量子信息物理前沿研讨会，邀请多位知名专家学者围绕
+ 量子信息、量子物质与量子技术的前沿进展作学术报告
+ 。学术报告集中在12月11日上午9:20开始，12月12日继续，
+ 地点为科学馆104室，感兴趣的同学需报名参会。
 LOCATION:科学馆/104
 END:VEVENT
 BEGIN:VEVENT
@@ -2875,11 +2875,11 @@ SUMMARY:From GIM to All-Charm Tetraquarks
 DTSTART;TZID=Asia/Shanghai:20261207T140000
 DTEND;TZID=Asia/Shanghai:20261207T154500
 UID:856132f8eed315579cc7508f6028bdcc@reportautocal
-DESCRIPTION:主讲人: Luciano Maiani 罗马大学\n\n报告回顾GIM机
- 制及其在1968至1976年间的发展，介绍该机制对粲夸克预言
- 和标准模型建立的重要意义；随后讨论全粲四夸克态这
- 一新前沿，探讨其在粒子物理研究中的理论意义与最新
- 进展。
+DESCRIPTION:主讲人: Luciano Maiani 罗马大学\n\n报告分两部分
+ ：第一部分回顾GIM机制及其在1968—1976年间对粲夸克预言
+ 和标准模型建立的影响；第二部分讨论全粲四夸克这一
+ 新前沿，介绍其理论背景、研究进展及在粒子物理中的
+ 意义。
 LOCATION:物理楼/W105
 END:VEVENT
 BEGIN:VEVENT
@@ -2888,11 +2888,12 @@ SUMMARY:The Photonic Spin Hall Effect and Gravitational-Wave Polarization
 DTSTART;TZID=Asia/Shanghai:20261210T150000
 DTEND;TZID=Asia/Shanghai:20261210T163000
 UID:895f592d28db88ddb2679fbf3f7db46a@reportautocal
-DESCRIPTION:主讲人: 冯珑珑 中山大学\n\n介绍光自旋-轨道相
- 互作用与光学狄拉克理论，涵盖光子自旋霍尔效应、拓
- 扑绝缘体、自旋-轨道角动量转换及矢量结构光自旋操控
- ；并探讨利用结构光自旋霍尔效应探测引力波偏振，为
- 检验引力波波粒二象性及度规引力理论提供新途径。
+DESCRIPTION:主讲人: 冯珑珑 中山大学\n\n报告介绍光学狄拉
+ 克理论，用于描述光在介质中的自旋—轨道角动量耦合
+ 及相关现象，包括光子自旋霍尔效应、光子拓扑绝缘体
+ 、自旋—轨道角动量转换和结构光场自旋调控；并探讨
+ 利用结构光自旋霍尔效应探测引力波偏振，为检验引力
+ 波波粒二象性及度规引力理论提供新途径。
 LOCATION:物理楼/E100
 END:VEVENT
 END:VCALENDAR
