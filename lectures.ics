@@ -2863,11 +2863,11 @@ SUMMARY:量子信息物理前沿研讨会
 DTSTART;TZID=Asia/Shanghai:20261211T092000
 DTEND;TZID=Asia/Shanghai:20261211T105000
 UID:76830733cae0ecd3b11f3e2ea60e1fee@reportautocal
-DESCRIPTION:主讲人: 多位专家学者\n\n清华大学物理系举办
- 量子信息物理前沿研讨会，邀请多位知名专家学者围绕
- 量子信息、量子物质与量子技术的前沿进展作学术报告
- 。学术报告集中在12月11日上午9:20开始，12月12日继续，
- 地点为科学馆104室，感兴趣的同学需报名参会。
+DESCRIPTION:主讲人: 未注明\n\n清华大学物理系举办量子信
+ 息物理前沿研讨会，邀请多位知名专家学者围绕量子信
+ 息、量子物质与量子技术的前沿进展作学术报告；报告
+ 集中在12月11日上午和12月12日，地点为科学馆104室，需提
+ 前报名。
 LOCATION:科学馆/104
 END:VEVENT
 BEGIN:VEVENT
@@ -2875,11 +2875,11 @@ SUMMARY:From GIM to All-Charm Tetraquarks
 DTSTART;TZID=Asia/Shanghai:20261207T140000
 DTEND;TZID=Asia/Shanghai:20261207T154500
 UID:856132f8eed315579cc7508f6028bdcc@reportautocal
-DESCRIPTION:主讲人: Luciano Maiani 罗马大学\n\n报告分两部分
- ：第一部分回顾GIM机制及其在1968—1976年间对粲夸克预言
- 和标准模型建立的影响；第二部分讨论全粲四夸克这一
- 新前沿，介绍其理论背景、研究进展及在粒子物理中的
- 意义。
+DESCRIPTION:主讲人: Luciano Maiani 罗马大学\n\n报告回顾GIM机
+ 制的提出及其对粲夸克预言和标准模型建立的重要作用
+ ，梳理1968至1976年的相关发展，并介绍全粲四夸克态研究
+ 这一粒子物理新前沿，讨论其物理意义与实验探索进展
+ 。
 LOCATION:物理楼/W105
 END:VEVENT
 BEGIN:VEVENT
@@ -2888,12 +2888,26 @@ SUMMARY:The Photonic Spin Hall Effect and Gravitational-Wave Polarization
 DTSTART;TZID=Asia/Shanghai:20261210T150000
 DTEND;TZID=Asia/Shanghai:20261210T163000
 UID:895f592d28db88ddb2679fbf3f7db46a@reportautocal
-DESCRIPTION:主讲人: 冯珑珑 中山大学\n\n报告介绍光学狄拉
- 克理论，用于描述光在介质中的自旋—轨道角动量耦合
- 及相关现象，包括光子自旋霍尔效应、光子拓扑绝缘体
- 、自旋—轨道角动量转换和结构光场自旋调控；并探讨
- 利用结构光自旋霍尔效应探测引力波偏振，为检验引力
- 波波粒二象性及度规引力理论提供新途径。
+DESCRIPTION:主讲人: 冯珑珑 中山大学\n\n报告介绍光的自旋
+ —轨道相互作用及光学狄拉克理论，用于直接描述光学
+ 介质中的自旋—轨道角动量耦合，涵盖光子自旋霍尔效
+ 应、光子拓扑绝缘体、自旋—轨道角动量转换和矢量结
+ 构光场中的自旋操控；并探讨利用结构光自旋霍尔效应
+ 探测引力波偏振，为检验引力波波粒二象性及度规引力
+ 理论提供新途径。
 LOCATION:物理楼/E100
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:神奇准粒子-马约拉纳（Majorana)任意子的探寻之路
+DTSTART;TZID=Asia/Shanghai:20261210T160000
+DTEND;TZID=Asia/Shanghai:20261210T173000
+UID:5ee7b5b9ea5d36f948e0d9566dbe3c09@reportautocal
+DESCRIPTION:主讲人: 高鸿钧 中国科学院物理研究所\n\n报告
+ 介绍马约拉纳费米子及其凝聚态模拟——马约拉纳零能
+ 模/任意子，重点讲述利用扫描隧道显微镜/谱在铁基超导
+ 体FeTe0.55Se0.45中观测纯净零能模、近量子化电导平台，并
+ 在LiFeAs中构筑可调控零能模格点阵列，探讨其用于拓扑
+ 量子计算的前景。
+LOCATION:物理楼/天行报告厅
 END:VEVENT
 END:VCALENDAR
