@@ -2863,11 +2863,11 @@ SUMMARY:量子信息物理前沿研讨会
 DTSTART;TZID=Asia/Shanghai:20261211T092000
 DTEND;TZID=Asia/Shanghai:20261211T105000
 UID:76830733cae0ecd3b11f3e2ea60e1fee@reportautocal
-DESCRIPTION:主讲人: 未注明\n\n清华大学物理系举办量子信
- 息物理前沿研讨会，邀请多位知名专家学者围绕量子信
- 息、量子物质与量子技术的前沿进展作学术报告；报告
- 集中在12月11日上午和12月12日，地点为科学馆104室，需提
- 前报名。
+DESCRIPTION:主讲人: 待定\n\n本次研讨会围绕量子信息、量
+ 子物质与量子技术的前沿进展展开，邀请多位知名专家
+ 学者作学术报告，促进相关领域学术交流与讨论。会议
+ 学术报告集中安排在12月11日上午和12月12日，欢迎感兴趣
+ 的同学报名参会。
 LOCATION:科学馆/104
 END:VEVENT
 BEGIN:VEVENT
@@ -2875,11 +2875,11 @@ SUMMARY:From GIM to All-Charm Tetraquarks
 DTSTART;TZID=Asia/Shanghai:20261207T140000
 DTEND;TZID=Asia/Shanghai:20261207T154500
 UID:856132f8eed315579cc7508f6028bdcc@reportautocal
-DESCRIPTION:主讲人: Luciano Maiani 罗马大学\n\n报告回顾GIM机
- 制的提出及其对粲夸克预言和标准模型建立的重要作用
- ，梳理1968至1976年的相关发展，并介绍全粲四夸克态研究
- 这一粒子物理新前沿，讨论其物理意义与实验探索进展
- 。
+DESCRIPTION:主讲人: 卢西亚诺·马亚尼 罗马大学\n\n报告分
+ 两部分：首先回顾GIM机制（1968—1976）的提出背景、理论
+ 内涵及其对预言粲夸克和建立粒子物理标准模型的关键
+ 作用；随后介绍全粲四夸克这一新前沿，讨论其实验发
+ 现、理论解释及相关研究进展。
 LOCATION:物理楼/W105
 END:VEVENT
 BEGIN:VEVENT
@@ -2888,26 +2888,26 @@ SUMMARY:The Photonic Spin Hall Effect and Gravitational-Wave Polarization
 DTSTART;TZID=Asia/Shanghai:20261210T150000
 DTEND;TZID=Asia/Shanghai:20261210T163000
 UID:895f592d28db88ddb2679fbf3f7db46a@reportautocal
-DESCRIPTION:主讲人: 冯珑珑 中山大学\n\n报告介绍光的自旋
- —轨道相互作用及光学狄拉克理论，用于直接描述光学
- 介质中的自旋—轨道角动量耦合，涵盖光子自旋霍尔效
- 应、光子拓扑绝缘体、自旋—轨道角动量转换和矢量结
- 构光场中的自旋操控；并探讨利用结构光自旋霍尔效应
- 探测引力波偏振，为检验引力波波粒二象性及度规引力
- 理论提供新途径。
+DESCRIPTION:主讲人: 冯珑珑 中山大学\n\n报告介绍光学狄拉
+ 克理论，用于描述光介质中自旋与轨道角动量耦合，涵
+ 盖光子自旋霍尔效应、光子拓扑绝缘体、自旋-轨道角动
+ 量转换及矢量结构光场自旋操控；并探讨利用结构光自
+ 旋霍尔效应探测引力波偏振，为检验引力波波粒二象性
+ 和引力理论提供新途径。
 LOCATION:物理楼/E100
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:神奇准粒子-马约拉纳（Majorana)任意子的探寻之路
+SUMMARY:★神奇准粒子-马约拉纳（Majorana)任意子的探寻之
+ 路
 DTSTART;TZID=Asia/Shanghai:20261210T160000
 DTEND;TZID=Asia/Shanghai:20261210T173000
 UID:5ee7b5b9ea5d36f948e0d9566dbe3c09@reportautocal
 DESCRIPTION:主讲人: 高鸿钧 中国科学院物理研究所\n\n报告
- 介绍马约拉纳费米子及其凝聚态模拟——马约拉纳零能
- 模/任意子，重点讲述利用扫描隧道显微镜/谱在铁基超导
- 体FeTe0.55Se0.45中观测纯净零能模、近量子化电导平台，并
- 在LiFeAs中构筑可调控零能模格点阵列，探讨其用于拓扑
- 量子计算的前景。
+ 围绕马约拉纳任意子这一拓扑量子计算基本单元，介绍
+ 利用扫描隧道显微镜/谱在铁基超导体中探寻与调控马约
+ 拉纳零能模的研究，包括在FeTe0.55Se0.45中观测纯净零能模
+ 及近量子化电导平台、在LiFeAs中构筑有序格点阵列，并
+ 讨论低维体系物性调控。
 LOCATION:物理楼/天行报告厅
 END:VEVENT
 END:VCALENDAR
