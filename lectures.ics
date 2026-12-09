@@ -2903,11 +2903,24 @@ DTSTART;TZID=Asia/Shanghai:20261210T160000
 DTEND;TZID=Asia/Shanghai:20261210T173000
 UID:5ee7b5b9ea5d36f948e0d9566dbe3c09@reportautocal
 DESCRIPTION:主讲人: 高鸿钧 中国科学院物理研究所\n\n报告
- 围绕马约拉纳任意子这一拓扑量子计算基本单元，介绍
- 利用扫描隧道显微镜/谱在铁基超导体中探寻与调控马约
- 拉纳零能模的研究，包括在FeTe0.55Se0.45中观测纯净零能模
- 及近量子化电导平台、在LiFeAs中构筑有序格点阵列，并
- 讨论低维体系物性调控。
+ 围绕马约拉纳任意子的探寻，介绍其作为拓扑量子计算
+ 基本单元的意义，重点讲述利用扫描隧道显微镜/谱在铁
+ 基超导体中观测马约拉纳零能模、发现近量子化电导平
+ 台及构筑可调控零能模格点阵列等工作，并涉及低维体
+ 系创制与物性调控。
 LOCATION:物理楼/天行报告厅
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Very Early Supernova Emission and Its Physical Mechanisms
+DTSTART;TZID=Asia/Shanghai:20261215T103000
+DTEND;TZID=Asia/Shanghai:20261215T120000
+UID:fe54ede0cf35cc7e2cdb23cbea7bb011@reportautocal
+DESCRIPTION:主讲人: 刘良端 华中师范大学\n\n本报告围绕超
+ 新星极早期辐射，介绍激波突破、激波冷却、辐射扩散
+ 及抛射物与星周介质相互作用等物理过程，及其在多波
+ 段光变中的特征；介绍TransFit数值框架在超新星辐射输运
+ 和光变模拟中的应用，并探讨爱因斯坦探针在早期X射线
+ 观测及多波段联合观测中的机遇。
+LOCATION:物理楼/W260
 END:VEVENT
 END:VCALENDAR
