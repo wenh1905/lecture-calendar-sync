@@ -2897,17 +2897,15 @@ DESCRIPTION:主讲人: 冯珑珑 中山大学\n\n报告介绍光学狄拉
 LOCATION:物理楼/E100
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:★神奇准粒子-马约拉纳（Majorana)任意子的探寻之
- 路
+SUMMARY:神奇准粒子-马约拉纳（Majorana)任意子的探寻之路
 DTSTART;TZID=Asia/Shanghai:20261210T160000
 DTEND;TZID=Asia/Shanghai:20261210T173000
 UID:5ee7b5b9ea5d36f948e0d9566dbe3c09@reportautocal
 DESCRIPTION:主讲人: 高鸿钧 中国科学院物理研究所\n\n报告
- 围绕马约拉纳任意子的探寻，介绍其作为拓扑量子计算
- 基本单元的意义，重点讲述利用扫描隧道显微镜/谱在铁
- 基超导体中观测马约拉纳零能模、发现近量子化电导平
- 台及构筑可调控零能模格点阵列等工作，并涉及低维体
- 系创制与物性调控。
+ 介绍马约拉纳费米子及其凝聚态模拟——马约拉纳任意
+ 子，重点讲述利用扫描隧道显微镜/谱在铁基超导体中观
+ 测磁通涡旋零能模、近量子化电导平台，并在LiFeAs中构
+ 筑可调控零能模格点阵列，探讨其拓扑量子计算意义。
 LOCATION:物理楼/天行报告厅
 END:VEVENT
 BEGIN:VEVENT
@@ -2915,12 +2913,23 @@ SUMMARY:Very Early Supernova Emission and Its Physical Mechanisms
 DTSTART;TZID=Asia/Shanghai:20261215T103000
 DTEND;TZID=Asia/Shanghai:20261215T120000
 UID:fe54ede0cf35cc7e2cdb23cbea7bb011@reportautocal
-DESCRIPTION:主讲人: 刘良端 华中师范大学\n\n本报告围绕超
- 新星极早期辐射，介绍激波突破、激波冷却、辐射扩散
- 及抛射物与星周介质相互作用等物理过程，及其在多波
- 段光变中的特征；介绍TransFit数值框架在超新星辐射输运
- 和光变模拟中的应用，并探讨爱因斯坦探针在早期X射线
- 观测及多波段联合观测中的机遇。
+DESCRIPTION:主讲人: 刘良端 华中师范大学\n\n报告综述超新
+ 星极早期辐射的物理过程，包括激波突破、激波冷却、
+ 辐射扩散及喷出物与星周介质相互作用，并介绍TransFit数
+ 值框架在光变曲线建模中的应用，重点讨论爱因斯坦探
+ 针捕捉早期X射线及空间X射线与地面多波段协同观测的机
+ 遇。
 LOCATION:物理楼/W260
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:On the Physics of Black Hole Images
+DTSTART;TZID=Asia/Shanghai:20261216T160000
+DTEND;TZID=Asia/Shanghai:20261216T173000
+UID:2553172b0fe6d9b7e936f644a2ef836d@reportautocal
+DESCRIPTION:主讲人: 陈斌 宁波大学\n\n报告围绕事件视界望
+ 远镜（EHT）发布的黑洞图像展开，介绍黑洞基本概念及
+ 研究历史，并讨论黑洞图像所编码的物理信息，包括报
+ 告人课题组近期相关研究成果。
+LOCATION:科学馆/104
 END:VEVENT
 END:VCALENDAR
