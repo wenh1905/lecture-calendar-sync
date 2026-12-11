@@ -2897,18 +2897,6 @@ DESCRIPTION:主讲人: 冯珑珑 中山大学\n\n报告介绍光学狄拉
 LOCATION:物理楼/E100
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:神奇准粒子-马约拉纳（Majorana)任意子的探寻之路
-DTSTART;TZID=Asia/Shanghai:20261210T160000
-DTEND;TZID=Asia/Shanghai:20261210T173000
-UID:5ee7b5b9ea5d36f948e0d9566dbe3c09@reportautocal
-DESCRIPTION:主讲人: 高鸿钧 中国科学院物理研究所\n\n报告
- 介绍马约拉纳费米子及其凝聚态模拟——马约拉纳任意
- 子，重点讲述利用扫描隧道显微镜/谱在铁基超导体中观
- 测磁通涡旋零能模、近量子化电导平台，并在LiFeAs中构
- 筑可调控零能模格点阵列，探讨其拓扑量子计算意义。
-LOCATION:物理楼/天行报告厅
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Very Early Supernova Emission and Its Physical Mechanisms
 DTSTART;TZID=Asia/Shanghai:20261215T103000
 DTEND;TZID=Asia/Shanghai:20261215T120000
@@ -2930,5 +2918,18 @@ DESCRIPTION:主讲人: 陈斌 宁波大学\n\n介绍黑洞基本概念与
  研究历史，讨论事件视界望远镜发布黑洞图像所编码的
  物理，并介绍课题组近期相关研究。
 LOCATION:科学馆/104
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:神奇准粒子-马约拉纳（Majorana)任意子的探寻之路
+DTSTART;TZID=Asia/Shanghai:20261210T160000
+DTEND;TZID=Asia/Shanghai:20261210T173000
+UID:5ee7b5b9ea5d36f948e0d9566dbe3c09@reportautocal
+DESCRIPTION:主讲人: 高鸿钧 中国科学院物理研究所\n\n报告
+ 介绍马约拉纳费米子与马约拉纳零能模，利用扫描隧道
+ 显微镜/谱在铁基超导体中观测纯净马约拉纳任意子及近
+ 量子化电导平台，并构筑可调控的零能模格点阵列，探
+ 讨其在拓扑量子计算中的应用，并涉及低维体系制备与
+ 物性调控。
+LOCATION:物理楼/天行报告厅
 END:VEVENT
 END:VCALENDAR
