@@ -2920,16 +2920,28 @@ DESCRIPTION:主讲人: 陈斌 宁波大学\n\n介绍黑洞基本概念与
 LOCATION:科学馆/104
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:神奇准粒子-马约拉纳（Majorana)任意子的探寻之路
+SUMMARY:★神奇准粒子-马约拉纳（Majorana)任意子的探寻之
+ 路
 DTSTART;TZID=Asia/Shanghai:20261210T160000
 DTEND;TZID=Asia/Shanghai:20261210T173000
 UID:5ee7b5b9ea5d36f948e0d9566dbe3c09@reportautocal
 DESCRIPTION:主讲人: 高鸿钧 中国科学院物理研究所\n\n报告
- 介绍马约拉纳费米子与马约拉纳零能模，利用扫描隧道
- 显微镜/谱在铁基超导体中观测纯净马约拉纳任意子及近
- 量子化电导平台，并构筑可调控的零能模格点阵列，探
- 讨其在拓扑量子计算中的应用，并涉及低维体系制备与
- 物性调控。
+ 介绍马约拉纳任意子的物理背景及其在拓扑量子计算中
+ 的意义，重点讲述利用扫描隧道显微镜/谱在铁基超导体
+ 中观测马约拉纳零能模、近量子化电导平台，并构筑可
+ 调控格点阵列，为拓扑量子计算提供新途径。
 LOCATION:物理楼/天行报告厅
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:室温半导体碲锌镉技术的近期发展和展望
+DTSTART;TZID=Asia/Shanghai:20261216T103000
+DTEND;TZID=Asia/Shanghai:20261216T113000
+UID:4ea613aa1ad0518dad88c83c06a9176a@reportautocal
+DESCRIPTION:主讲人: 朱越锋 密歇根大学核工程与放射学科
+ 学系\n\n报告介绍室温半导体探测器材料碲锌镉（CdZnTe）
+ 技术的近期发展，重点涵盖材料、电子学和算法三方面
+ 进展，并展望其未来应用前景。碲锌镉是目前最成熟的
+ 室温半导体探测器材料。
+LOCATION:刘卿楼/402
 END:VEVENT
 END:VCALENDAR
