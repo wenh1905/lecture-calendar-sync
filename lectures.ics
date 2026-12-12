@@ -2938,10 +2938,10 @@ DTSTART;TZID=Asia/Shanghai:20261216T103000
 DTEND;TZID=Asia/Shanghai:20261216T113000
 UID:4ea613aa1ad0518dad88c83c06a9176a@reportautocal
 DESCRIPTION:主讲人: 朱越锋 密歇根大学核工程与放射学科
- 学系\n\n报告介绍室温半导体探测器材料碲锌镉（CdZnTe）
- 技术的近期发展，重点涵盖材料、电子学和算法三方面
- 进展，并展望其未来应用前景。碲锌镉是目前最成熟的
- 室温半导体探测器材料。
+ 学系\n\n碲锌镉是当前室温半导体探测器中最成熟的材料
+ 。报告将介绍碲锌镉半导体技术的近期发展，涵盖材料
+ 、电子学和算法等方面的进展，并对其未来发展方向与
+ 应用前景进行展望。
 LOCATION:刘卿楼/402
 END:VEVENT
 END:VCALENDAR
