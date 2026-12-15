@@ -2951,11 +2951,10 @@ DTSTART;TZID=Asia/Shanghai:20261215T100000
 DTEND;TZID=Asia/Shanghai:20261215T113000
 UID:94e178cae259aff96c1b37437f600dce@reportautocal
 DESCRIPTION:主讲人: 陶镇生 复旦大学\n\n报告利用自旋电子
- 太赫兹发射光谱追踪磁性异质结中自旋与轨道角动量的
- 超快动力学，区分二者对太赫兹发射的贡献，发现重金
- 属中轨道扩散长度明显短于自旋扩散长度，并定量比较3d
- 铁磁体中的轨道泵浦与自旋泵浦效率，还给出RuO2中轨道
- 流注入的证据。
+ 太赫兹发射光谱研究磁性异质结中的超快自旋与轨道角
+ 动量动力学，区分二者对太赫兹发射的贡献，揭示轨道
+ 扩散长度及轨道泵浦效率，并探讨RuO2等交替磁体中的轨
+ 道流注入证据。
 LOCATION:物理楼/W361
 END:VEVENT
 BEGIN:VEVENT
@@ -2963,14 +2962,13 @@ SUMMARY:Topological Phases and Transitions Beyond Equilibrium
 DTSTART;TZID=Asia/Shanghai:20261215T143000
 DTEND;TZID=Asia/Shanghai:20261215T160000
 UID:8854897c9879fe151f24683c23503bc3@reportautocal
-DESCRIPTION:主讲人: 黄泽敏 科隆大学\n\n报告探讨超越平衡
- 态的拓扑相与相变：拓扑缺陷定义不依赖动力学，而动
- 力学决定其束缚、增殖或产生新集体行为；环境耦合使
- 纯态变为混合态。报告以(1+1)维确定性系统展示时空涡旋
- 驱动定向渗流普适类相变，并讨论开放量子自旋链中对
- 称电荷与环境交换下仍存活的量子化拓扑响应及新型混
- 合态相。
-LOCATION:杨振宁高等研究院/322
+DESCRIPTION:主讲人: 黄泽敏 科隆大学\n\n报告探讨平衡态之
+ 外的拓扑相与相变。首先研究(1+1)维确定性系统，展示时
+ 空涡旋如何驱动属于有向渗流普适类的非平衡相变；随
+ 后转向开放量子系统中的自旋链，证明在对称电荷与环
+ 境的交换下，量子化拓扑响应依然存活，从而揭示出既
+ 无纯态对应、也无强对称对应的混合态拓扑相。
+LOCATION:高等研究院/322会议室
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Nucleosynthesis and relativistic jet formation in neutron-star mer
@@ -2978,11 +2976,13 @@ SUMMARY:Nucleosynthesis and relativistic jet formation in neutron-star mer
 DTSTART;TZID=Asia/Shanghai:20261217T150000
 DTEND;TZID=Asia/Shanghai:20261217T163000
 UID:99ce04d22d1dc0f8de5b08b795d0ba62@reportautocal
-DESCRIPTION:主讲人: Daniel Siegel 格赖夫斯瓦尔德大学\n\n报告
- 探讨中子星并合与恒星坍缩中重元素核合成及相对论喷
- 流形成，强调伽马射线暴与快中子俘获过程的联系，并
- 介绍广义相对论磁流体模拟、吸积驱动喷流及原中子星
- 或磁星附近的发电机机制。
+DESCRIPTION:主讲人: 丹尼尔·西格尔 格赖夫斯瓦尔德大学\n
+ \n报告探讨中子星并合与恒星坍缩中的相对论喷流及重元
+ 素核合成，指出伽马射线暴与r过程核合成存在内在联系
+ 。综述广义相对论磁流体模拟，涵盖双中子星并合、快
+ 速自转大质量恒星坍缩和白矮星吸积诱导坍缩，重点讨
+ 论吸积驱动喷流、发电机机制及原中子星周围外流核合
+ 成。
 LOCATION:物理楼/E100
 END:VEVENT
 END:VCALENDAR
