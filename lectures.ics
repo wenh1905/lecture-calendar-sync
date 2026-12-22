@@ -2990,11 +2990,11 @@ SUMMARY:Dissipation-Shaped Steady States and Nonlinear Responses
 DTSTART;TZID=Asia/Shanghai:20261222T100000
 DTEND;TZID=Asia/Shanghai:20261222T113000
 UID:52a3e99c4e270b5d0843ef7353d6af5e@reportautocal
-DESCRIPTION:主讲人: 施李坤 浙江大学\n\n报告探讨耗散环境
- 如何塑造周期驱动量子系统的非平衡稳态与非线性响应
- ，比较费米浴和玻色浴产生的Floquet费米液体与非费米液
- 体，并分析其量子振荡和整流效应；进一步揭示二阶直
- 流电导对微观耗散机制的依赖及新动能贡献。
+DESCRIPTION:主讲人: 施李坤 浙江大学\n\n报告探讨耗散如何
+ 塑造周期驱动量子系统的非平衡稳态与非线性响应，比
+ 较费米浴和玻色浴导致的Floquet费米液体、非费米液体及
+ 量子振荡，并分析耗散机制对二阶直流电导和非线性输
+ 运的影响。
 LOCATION:物理楼/W105
 END:VEVENT
 BEGIN:VEVENT
@@ -3002,13 +3002,12 @@ SUMMARY:Migdal效应直接观测的一些结果和暗物质探测计划
 DTSTART;TZID=Asia/Shanghai:20261224T160000
 DTEND;TZID=Asia/Shanghai:20261224T173000
 UID:e45ccd696bdf48c80eb53c61d0caa854@reportautocal
-DESCRIPTION:主讲人: 郑阳恒 中国科学院大学\n\n报告介绍研
- 究团队利用自主研制的微结构气体探测器与像素读出芯
- 片构成的超灵敏探测系统，在中子-原子核散射实验中首
- 次直接证实了1939年基于量子力学预言的米格达尔效应，
- 展示相关最新观测结果，为突破轻质量暗物质探测阈值
- 提供关键依据，并介绍依托锦屏深地实验室研发新一代
- 低阈值暗物质探测器的计划。
+DESCRIPTION:主讲人: 郑阳恒 中国科学院大学\n\n报告介绍利
+ 用微结构气体探测器与像素读出芯片组成的超灵敏探测
+ 系统，在中子-原子核散射实验中直接证实米格达尔效应
+ ，并展示最新观测结果；同时介绍基于相关技术研发低
+ 阈值暗物质探测器、依托锦屏深地实验室探测低于GeV暗
+ 物质粒子的计划。
 LOCATION:物理楼/天行报告厅
 END:VEVENT
 BEGIN:VEVENT
@@ -3018,12 +3017,11 @@ DTSTART;TZID=Asia/Shanghai:20261222T160000
 DTEND;TZID=Asia/Shanghai:20261222T173000
 UID:11a8e78ee8f1adf9b236541eb4179ade@reportautocal
 DESCRIPTION:主讲人: 黄施霖 香港科技大学\n\n本系列讲座分
- 两讲，围绕容错量子测量中的Shor与Steane两种方案，介绍
- 一个统一的综合测量框架：首先构造可在Shor方案与Steane
- 方案之间连续插值的症结提取协议，并分析其在时空资
- 源上的权衡；随后将思想推广到同态逻辑测量，展示代
- 数拓扑工具如何指导高通量量子纠错码的容错测量协议
- 设计。
-LOCATION:科学馆/322
+ 两讲，探讨容错量子测量中Shor与Steane两条看似不同路径
+ 的统一框架。首先介绍一类在Shor与Steane方案之间过渡的
+ 伴随式提取协议族，分析其时空权衡关系；进而将这些
+ 思想推广至同态逻辑测量，并说明代数拓扑工具如何指
+ 导高码率量子码的容错测量协议设计。
+LOCATION:杨振宁高等研究院/322
 END:VEVENT
 END:VCALENDAR
