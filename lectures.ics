@@ -3016,12 +3016,13 @@ SUMMARY:Fault-Tolerant Syndrome Extraction and Logical Measurements: Shor
 DTSTART;TZID=Asia/Shanghai:20261222T160000
 DTEND;TZID=Asia/Shanghai:20261222T173000
 UID:11a8e78ee8f1adf9b236541eb4179ade@reportautocal
-DESCRIPTION:主讲人: 黄施霖 香港科技大学\n\n本系列讲座共
- 两讲，分别于12月22日和23日16:00举行。报告将探讨容错量
- 子测量方面的两个主要方案：Shor方案与Steane方案；先介
- 绍介于两者之间的一族综合征提取协议及其时空权衡，
- 再推广到同态逻辑测量，并说明代数拓扑工具如何指导
- 高码率量子纠错码的容错测量协议设计。
+DESCRIPTION:主讲人: 黄施霖 香港科技大学\n\n本系列两讲聚
+ 焦容错量子测量。Shor与Steane提出了两种看似不同的容错
+ 测量方案，报告将建立统一框架将二者联系起来并加以
+ 推广：首先介绍介于Shor与Steane之间的一族伴随式提取协
+ 议，讨论其时空权衡；进而把思想推广到同态逻辑测量
+ ，说明代数拓扑工具如何指导高码率量子码的容错测量
+ 协议设计。
 LOCATION:科学馆/322
 END:VEVENT
 END:VCALENDAR
