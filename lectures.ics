@@ -2998,19 +2998,6 @@ DESCRIPTION:主讲人: 施李坤 浙江大学\n\n报告探讨耗散如何
 LOCATION:物理楼/W105
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Migdal效应直接观测的一些结果和暗物质探测计划
-DTSTART;TZID=Asia/Shanghai:20261224T160000
-DTEND;TZID=Asia/Shanghai:20261224T173000
-UID:e45ccd696bdf48c80eb53c61d0caa854@reportautocal
-DESCRIPTION:主讲人: 郑阳恒 中国科学院大学\n\n报告介绍团
- 队利用微结构气体探测器与像素读出芯片组成超灵敏探
- 测系统，在中子-原子核散射实验中首次直接证实米格达
- 尔效应，并展示最新观测结果；同时介绍基于该技术研
- 发的新一代低阈值暗物质探测器及锦屏深地实验室轻质
- 量暗物质探测计划。
-LOCATION:物理楼/天行报告厅
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Fault-Tolerant Syndrome Extraction and Logical Measurements: Shor
  \, Steane\, and Beyond
 DTSTART;TZID=Asia/Shanghai:20261222T160000
@@ -3024,5 +3011,18 @@ DESCRIPTION:主讲人: 黄施霖 香港科技大学\n\n本系列两讲聚
  ，说明代数拓扑工具如何指导高码率量子码的容错测量
  协议设计。
 LOCATION:科学馆/322
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Migdal效应直接观测的一些结果和暗物质探测计划
+DTSTART;TZID=Asia/Shanghai:20261224T160000
+DTEND;TZID=Asia/Shanghai:20261224T173000
+UID:e45ccd696bdf48c80eb53c61d0caa854@reportautocal
+DESCRIPTION:主讲人: 郑阳恒 中国科学院大学\n\n报告该团队
+ 利用自研超灵敏探测系统，在中子-原子核散射实验中首
+ 次直接证实1939年量子力学预言的米格达尔效应，并介绍
+ 最新观测结果，为突破轻质量暗物质探测阈值限制提供
+ 依据；同时介绍依托锦屏深地实验室研制的新一代低阈
+ 值暗物质探测器。
+LOCATION:物理楼/天行报告厅
 END:VEVENT
 END:VCALENDAR
