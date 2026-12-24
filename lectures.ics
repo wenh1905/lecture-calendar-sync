@@ -3017,13 +3017,12 @@ SUMMARY:Migdal效应直接观测的一些结果和暗物质探测计划
 DTSTART;TZID=Asia/Shanghai:20261224T160000
 DTEND;TZID=Asia/Shanghai:20261224T173000
 UID:e45ccd696bdf48c80eb53c61d0caa854@reportautocal
-DESCRIPTION:主讲人: 郑阳恒 中国科学院大学\n\n报告介绍研
- 究团队利用自研的"微结构气体探测器+像素读出芯片"超
- 灵敏探测系统，在中子-原子核散射实验中首次直接证实
- 了米格达尔效应，并给出最新观测结果；该成果为突破
- 轻质量暗物质探测的阈值限制提供关键依据，团队据此
- 发展新一代低阈值暗物质探测器，依托锦屏深地实验室
- 搜寻质量低于GeV的暗物质粒子。
+DESCRIPTION:主讲人: 郑阳恒 中国科学院大学\n\n研究团队利
+ 用自主研制的微结构气体探测器与像素读出芯片超灵敏
+ 探测系统，在中子-原子核散射实验中首次直接证实1939年
+ 量子力学预言的米格达尔效应，报告最新观测结果，为
+ 突破轻质量暗物质探测阈值限制提供依据，并介绍依托
+ 锦屏深地实验室研发低阈值暗物质探测器的计划。
 LOCATION:物理楼/天行报告厅
 END:VEVENT
 BEGIN:VEVENT
@@ -3031,12 +3030,14 @@ SUMMARY:Hybrid Atomic Systems and Interspecies Rydberg Interactions
 DTSTART;TZID=Asia/Shanghai:20261228T110000
 DTEND;TZID=Asia/Shanghai:20261228T123000
 UID:31f943e223fd203fade2ac45b4da97d7@reportautocal
-DESCRIPTION:主讲人: Wenchao Xu 苏黎世联邦理工学院\n\n报告介
- 绍基于镱-铷混合原子阵列的量子信息处理架构：以单个Y
- b原子作数据量子比特，Rb原子系综作辅助比特，利用其
- 增强的集体光学响应实现快速非破坏性读出及数十微秒
- 内的单步稳定子测量，并实验表征种间里德堡态Förster共
- 振、实现相互作用强度快速调控。
+DESCRIPTION:主讲人: Wenchao Xu 苏黎世联邦理工学院\n\n本报告
+ 介绍基于镱-铷（Yb–Rb）混合原子阵列的量子信息处理架
+ 构：以单个Yb原子作为数据比特、Rb原子系综作为辅助比
+ 特，利用其增强的集体光学响应实现快速非破坏性读出
+ ，并有望在数十微秒内完成单步稳定子测量。报告还将
+ 展示Yb与Rb里德堡态间Förster共振的实验表征与相互作用
+ 强度快速调控，并展望该平台在量子多体动力学与原子-
+ 光子界面中的应用。
 LOCATION:物理楼/W260
 END:VEVENT
 BEGIN:VEVENT
@@ -3047,10 +3048,23 @@ DTEND;TZID=Asia/Shanghai:20261225T120000
 UID:6cf0898e4b4fd999e9be3d6969871deb@reportautocal
 DESCRIPTION:主讲人: Mingru Yang 马克斯·普朗克量子光学研究
  所\n\n报告介绍在数字量子计算机上高效制备和利用自旋
- 压缩态的量子算法，提出自适应局域线路协议，将制备
- 深度优化到对数级并证明其最优性；进一步用于制备Dicke
- 态，并在含噪声超导量子比特模拟中实现超越标准量子
- 极限的测量增益。
+ 压缩态的算法，提出深度为O(log(1/ξ))的自适应局域线路
+ 协议，证明其对置换对称态的最优性，并用于更省资源
+ 地制备Dicke态；在含噪声模型下，55个超导量子比特模拟
+ 预测可获得超越标准量子极限4.2 dB的计量增益。
 LOCATION:物理楼/W361
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:★Spatiotemporal Optical Control of Strongly Coupled Polaritons
+DTSTART;TZID=Asia/Shanghai:20261229T100000
+DTEND;TZID=Asia/Shanghai:20261229T113000
+UID:947b09524e71e04d4249bcd6fc6cf143@reportautocal
+DESCRIPTION:主讲人: 刘文静 北京大学\n\n报告围绕强耦合极
+ 化激元展开，介绍如何利用其色散设计与非线性响应，
+ 在空间上借助双曲色散突破衍射极限压缩光场，在时间
+ 上通过快速改变光—物质耦合强度实现能带和拓扑性质
+ 的超快全光调控，并讨论宽频谱极化激元与强场光源及
+ 时空联合调控前景。
+LOCATION:物理楼/W105
 END:VEVENT
 END:VCALENDAR
