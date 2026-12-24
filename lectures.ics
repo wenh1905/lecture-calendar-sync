@@ -3017,12 +3017,40 @@ SUMMARY:Migdal效应直接观测的一些结果和暗物质探测计划
 DTSTART;TZID=Asia/Shanghai:20261224T160000
 DTEND;TZID=Asia/Shanghai:20261224T173000
 UID:e45ccd696bdf48c80eb53c61d0caa854@reportautocal
-DESCRIPTION:主讲人: 郑阳恒 中国科学院大学\n\n报告该团队
- 利用自研超灵敏探测系统，在中子-原子核散射实验中首
- 次直接证实1939年量子力学预言的米格达尔效应，并介绍
- 最新观测结果，为突破轻质量暗物质探测阈值限制提供
- 依据；同时介绍依托锦屏深地实验室研制的新一代低阈
- 值暗物质探测器。
+DESCRIPTION:主讲人: 郑阳恒 中国科学院大学\n\n报告介绍研
+ 究团队利用自研的"微结构气体探测器+像素读出芯片"超
+ 灵敏探测系统，在中子-原子核散射实验中首次直接证实
+ 了米格达尔效应，并给出最新观测结果；该成果为突破
+ 轻质量暗物质探测的阈值限制提供关键依据，团队据此
+ 发展新一代低阈值暗物质探测器，依托锦屏深地实验室
+ 搜寻质量低于GeV的暗物质粒子。
 LOCATION:物理楼/天行报告厅
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hybrid Atomic Systems and Interspecies Rydberg Interactions
+DTSTART;TZID=Asia/Shanghai:20261228T110000
+DTEND;TZID=Asia/Shanghai:20261228T123000
+UID:31f943e223fd203fade2ac45b4da97d7@reportautocal
+DESCRIPTION:主讲人: Wenchao Xu 苏黎世联邦理工学院\n\n报告介
+ 绍基于镱-铷混合原子阵列的量子信息处理架构：以单个Y
+ b原子作数据量子比特，Rb原子系综作辅助比特，利用其
+ 增强的集体光学响应实现快速非破坏性读出及数十微秒
+ 内的单步稳定子测量，并实验表征种间里德堡态Förster共
+ 振、实现相互作用强度快速调控。
+LOCATION:物理楼/W260
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Digital Quantum Algorithms for Generating and Utilizing Spin Squee
+ zed States
+DTSTART;TZID=Asia/Shanghai:20261225T103000
+DTEND;TZID=Asia/Shanghai:20261225T120000
+UID:6cf0898e4b4fd999e9be3d6969871deb@reportautocal
+DESCRIPTION:主讲人: Mingru Yang 马克斯·普朗克量子光学研究
+ 所\n\n报告介绍在数字量子计算机上高效制备和利用自旋
+ 压缩态的量子算法，提出自适应局域线路协议，将制备
+ 深度优化到对数级并证明其最优性；进一步用于制备Dicke
+ 态，并在含噪声超导量子比特模拟中实现超越标准量子
+ 极限的测量增益。
+LOCATION:物理楼/W361
 END:VEVENT
 END:VCALENDAR
