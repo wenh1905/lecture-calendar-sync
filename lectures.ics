@@ -3046,10 +3046,10 @@ DTSTART;TZID=Asia/Shanghai:20261228T110000
 DTEND;TZID=Asia/Shanghai:20261228T123000
 UID:31f943e223fd203fade2ac45b4da97d7@reportautocal
 DESCRIPTION:主讲人: Wenchao Xu 苏黎世联邦理工学院\n\n报告介
- 绍镱-铷混合原子阵列架构，以单个镱原子作为数据量子
- 比特、铷原子系综作为辅助比特，利用集体光学响应实
- 现快速无损读出与稳定子测量，并研究种间里德堡福斯
- 特共振及相互作用调控，面向可扩展容错量子计算。
+ 绍镱-铷混合原子阵列架构，利用镱原子作数据量子比特
+ 、铷原子系综作辅助比特，实现快速无损读出与稳定子
+ 测量；并通过表征种间里德堡福斯特共振，展示相互作
+ 用强度的快速调控，面向可扩展容错量子计算。
 LOCATION:物理楼/W260
 END:VEVENT
 BEGIN:VEVENT
@@ -3058,28 +3058,26 @@ SUMMARY:Digital Quantum Algorithms for Generating and Utilizing Spin Squee
 DTSTART;TZID=Asia/Shanghai:20261225T103000
 DTEND;TZID=Asia/Shanghai:20261225T120000
 UID:6cf0898e4b4fd999e9be3d6969871deb@reportautocal
-DESCRIPTION:主讲人: Mingru Yang Max Planck Institute of Quantum Optics
- \n\n报告介绍在数字量子计算机上高效制备与利用自旋压
- 缩态（SSS）的算法。提出自适应局域线路协议，以深度 O
- (log(1/ξ)) 制备压缩参数为 ξ 的 SSS，较非自适应方法有指
- 数级提升，并通过纠缠熵下界证明该深度对置换对称 SSS 
- 最优。进一步用压缩范式以更少资源制备 Dicke 态；在含
- 辅助比特的 55 个超导比特上模拟，预测可超越标准量子
- 极限 4.2 dB，为近期数字量子器件上的量子度量奠定基础
- 。
+DESCRIPTION:主讲人: Mingru Yang 马克斯·普朗克量子光学研究
+ 所\n\n报告介绍在数字量子计算机上高效制备与利用自旋
+ 压缩态的新算法，提出自适应局域线路方案，以对数深
+ 度实现给定压缩参数的制备，并证明该深度对置换对称
+ 压缩态最优；同时以更少资源制备Dicke态，并在含噪声模
+ 型中预测55个超导量子比特可达超出标准量子极限4.2 dB的
+ 计量增益。
 LOCATION:物理楼/W361
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:★强耦合极化激元的时空光场调控
+SUMMARY:强耦合极化激元的时空光场调控
 DTSTART;TZID=Asia/Shanghai:20261229T100000
 DTEND;TZID=Asia/Shanghai:20261229T113000
 UID:20f7dd6d09bb7d7670e981faaf32e7df@reportautocal
 DESCRIPTION:主讲人: 刘文静 北京大学\n\n报告介绍强耦合极
- 化激元的时空光场调控，利用色散设计与非线性响应，
- 在空间上借助双曲色散压缩光场并由外场调控传播，在
- 时间上通过快速改变光与物质耦合驱动能带与拓扑转变
- ，实现超快全光调控，并讨论宽频谱极化激元与强场光
- 源的前景。
+ 化激元的时空光场调控：利用色散设计与非线性响应，
+ 在空间上借助各向异性材料的双曲色散实现深亚波长光
+ 场压缩，在时间上通过快速改变光-物质耦合强度驱动能
+ 带与拓扑性质转变，实现超快全光调控，并讨论宽频谱
+ 极化激元与强场光源进展。
 LOCATION:物理楼/W105
 END:VEVENT
 END:VCALENDAR
