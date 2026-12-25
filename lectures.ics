@@ -3045,11 +3045,11 @@ SUMMARY:Hybrid Atomic Systems and Interspecies Rydberg Interactions
 DTSTART;TZID=Asia/Shanghai:20261228T110000
 DTEND;TZID=Asia/Shanghai:20261228T123000
 UID:31f943e223fd203fade2ac45b4da97d7@reportautocal
-DESCRIPTION:主讲人: Wenchao Xu 苏黎世联邦理工学院\n\n报告介
- 绍镱-铷混合原子阵列架构，利用镱原子作数据量子比特
- 、铷原子系综作辅助比特，实现快速无损读出与稳定子
- 测量；并通过表征种间里德堡福斯特共振，展示相互作
- 用强度的快速调控，面向可扩展容错量子计算。
+DESCRIPTION:主讲人: Wenchao Xu 苏黎世联邦理工学院\n\n本报告
+ 介绍基于镱-铷混合原子阵列的量子信息处理架构：以单
+ 个镱原子作为数据量子比特，铷原子系综作为辅助比特
+ ，实现快速、非破坏性读取及单步稳定子测量，并实验
+ 表征种间里德堡福斯特共振与相互作用强度调控。
 LOCATION:物理楼/W260
 END:VEVENT
 BEGIN:VEVENT
@@ -3059,12 +3059,12 @@ DTSTART;TZID=Asia/Shanghai:20261225T103000
 DTEND;TZID=Asia/Shanghai:20261225T120000
 UID:6cf0898e4b4fd999e9be3d6969871deb@reportautocal
 DESCRIPTION:主讲人: Mingru Yang 马克斯·普朗克量子光学研究
- 所\n\n报告介绍在数字量子计算机上高效制备与利用自旋
- 压缩态的新算法，提出自适应局域线路方案，以对数深
- 度实现给定压缩参数的制备，并证明该深度对置换对称
- 压缩态最优；同时以更少资源制备Dicke态，并在含噪声模
- 型中预测55个超导量子比特可达超出标准量子极限4.2 dB的
- 计量增益。
+ 所\n\n报告探讨如何在数字量子计算机上高效制备与利用
+ 自旋压缩态。提出自适应局域线路方案，将压缩参数为ξ
+ 的制备深度降至O(log(1/ξ))，证明其对置换对称态最优，
+ 并可更省资源地制备Dicke态；在含噪声模型下模拟55个超
+ 导比特，预言超越标准量子极限4.2 dB的测量增益，为近
+ 期量子精密测量开辟路径。
 LOCATION:物理楼/W361
 END:VEVENT
 BEGIN:VEVENT
@@ -3072,12 +3072,10 @@ SUMMARY:强耦合极化激元的时空光场调控
 DTSTART;TZID=Asia/Shanghai:20261229T100000
 DTEND;TZID=Asia/Shanghai:20261229T113000
 UID:20f7dd6d09bb7d7670e981faaf32e7df@reportautocal
-DESCRIPTION:主讲人: 刘文静 北京大学\n\n报告介绍强耦合极
- 化激元的时空光场调控：利用色散设计与非线性响应，
- 在空间上借助各向异性材料的双曲色散实现深亚波长光
- 场压缩，在时间上通过快速改变光-物质耦合强度驱动能
- 带与拓扑性质转变，实现超快全光调控，并讨论宽频谱
- 极化激元与强场光源进展。
+DESCRIPTION:主讲人: 刘文静 北京大学\n\n报告围绕强耦合极
+ 化激元的时空光场调控，介绍利用色散设计与非线性响
+ 应在空间上压缩光场、在时间上实现超快全光调控，并
+ 讨论宽频谱极化激元与强场光源进展及前景。
 LOCATION:物理楼/W105
 END:VEVENT
 END:VCALENDAR
