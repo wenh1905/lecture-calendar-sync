@@ -3028,33 +3028,6 @@ DESCRIPTION:主讲人: 郑阳恒 中国科学院大学\n\n报告人团队
 LOCATION:物理楼/天行报告厅
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Hybrid Atomic Systems and Interspecies Rydberg Interactions
-DTSTART;TZID=Asia/Shanghai:20261228T110000
-DTEND;TZID=Asia/Shanghai:20261228T123000
-UID:31f943e223fd203fade2ac45b4da97d7@reportautocal
-DESCRIPTION:主讲人: 徐文超 苏黎世联邦理工学院\n\n报告介
- 绍混合镱-铷原子阵列架构，利用镱原子作为数据量子比
- 特、铷原子系综作为辅助，实现快速非破坏性读取；并
- 通过表征镱-铷里德堡态间的Förster共振，实现种间相互
- 作用强度的快速调控，面向可扩展容错量子计算及量子
- 多体动力学研究。
-LOCATION:物理楼/W260
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Digital Quantum Algorithms for Generating and Utilizing Spin Squee
- zed States
-DTSTART;TZID=Asia/Shanghai:20261225T103000
-DTEND;TZID=Asia/Shanghai:20261225T120000
-UID:6cf0898e4b4fd999e9be3d6969871deb@reportautocal
-DESCRIPTION:主讲人: Mingru Yang 马克斯·普朗克量子光学研究
- 所\n\n报告介绍在数字量子计算机上高效制备与利用自旋
- 压缩态的算法，提出自适应局域线路协议，以 O(log(1/ξ)) 
- 深度制备压缩态并证明其最优性；还将压缩范式用于制
- 备 Dicke 态，并在含噪声模型下预测 55 个超导量子比特可
- 获得超越标准量子极限 4.2 dB 的计量增益。
-LOCATION:物理楼/W361
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:★Spatiotemporal Optical Control of Strongly Coupled Polaritons
 DTSTART;TZID=Asia/Shanghai:20261229T100000
 DTEND;TZID=Asia/Shanghai:20261229T113000
@@ -3065,6 +3038,46 @@ DESCRIPTION:主讲人: 刘文静 北京大学\n\n报告围绕强耦合极
  至亚波长，外场可调传播；快速改变光与物质耦合强度
  可驱动能带与拓扑转变，实现超快全光调控，并展望宽
  频谱极化激元与强场光源。
+LOCATION:物理楼/W105
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hybrid Atomic Systems and Interspecies Rydberg Interactions
+DTSTART;TZID=Asia/Shanghai:20261228T110000
+DTEND;TZID=Asia/Shanghai:20261228T123000
+UID:31f943e223fd203fade2ac45b4da97d7@reportautocal
+DESCRIPTION:主讲人: Wenchao Xu 苏黎世联邦理工学院\n\n报告介
+ 绍镱-铷混合原子阵列架构：以单个镱原子作数据量子比
+ 特，铷原子系综作辅助比特，利用集体光学响应实现快
+ 速无损读出与稳定子测量；并表征种间里德堡态Förster共
+ 振，实现相互作用强度快速调控，面向可扩展容错量子
+ 计算。
+LOCATION:物理楼/W260
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Digital Quantum Algorithms for Generating and Utilizing Spin Squee
+ zed States
+DTSTART;TZID=Asia/Shanghai:20261225T103000
+DTEND;TZID=Asia/Shanghai:20261225T120000
+UID:6cf0898e4b4fd999e9be3d6969871deb@reportautocal
+DESCRIPTION:主讲人: Mingru Yang 马克斯·普朗克量子光学研究
+ 所\n\n报告介绍在数字量子计算机上高效制备和利用自旋
+ 压缩态的算法：提出自适应局域线路协议，以O(log(1/ξ))
+ 深度制备压缩参数为ξ的自旋压缩态，并证明其最优性；
+ 还用于更省资源地制备Dicke态，并在含噪声超导量子比特
+ 模拟中预测超越标准量子极限4.2 dB的计量增益。
+LOCATION:物理楼/W361
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:强耦合极化激元的时空光场调控
+DTSTART;TZID=Asia/Shanghai:20261229T100000
+DTEND;TZID=Asia/Shanghai:20261229T113000
+UID:20f7dd6d09bb7d7670e981faaf32e7df@reportautocal
+DESCRIPTION:主讲人: 刘文静 北京大学\n\n报告围绕光与物质
+ 强耦合形成的极化激元，介绍利用其色散设计与非线性
+ 响应在空间和时间尺度调控光场：通过各向异性材料双
+ 曲色散实现深亚波长光场压缩与外场调控，利用耦合强
+ 度快速变化驱动能带和拓扑性质转变，实现超快全光调
+ 控，并讨论宽频谱极化激元与强场光源进展。
 LOCATION:物理楼/W105
 END:VEVENT
 END:VCALENDAR
