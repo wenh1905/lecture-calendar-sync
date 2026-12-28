@@ -3078,4 +3078,18 @@ DESCRIPTION:主讲人: 刘文静 北京大学\n\n报告围绕强耦合极
  讨论宽频谱极化激元与强场光源进展及前景。
 LOCATION:物理楼/W105
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:★物理系金锝青年学者年度论坛
+DTSTART;TZID=Asia/Shanghai:20261231T095000
+DTEND;TZID=Asia/Shanghai:20261231T115900
+UID:e9596e12d164ceeb85adc606d72324c1@reportautocal
+DESCRIPTION:主讲人: 高飞 清华大学；丁世谦 清华大学；孙
+ 志远 清华大学；曹远胜 清华大学；施舒哲 清华大学；
+ 王冲 清华大学\n\n物理系金锝青年学者年度论坛包含六场
+ 学术报告，涉及暗物质实验测量太阳中微子、核钟、光
+ 调控物质、生物大分子非平衡控制、核天体物理及莫尔
+ 超晶格量子物理等；其中莫尔超晶格报告与低维半导体
+ 相关。
+LOCATION:物理楼/W101
+END:VEVENT
 END:VCALENDAR
