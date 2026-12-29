@@ -3079,19 +3079,6 @@ DESCRIPTION:主讲人: 刘文静 北京大学\n\n报告围绕强耦合极
 LOCATION:物理楼/W105
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:★物理系金锝青年学者年度论坛
-DTSTART;TZID=Asia/Shanghai:20261231T095000
-DTEND;TZID=Asia/Shanghai:20261231T115900
-UID:e9596e12d164ceeb85adc606d72324c1@reportautocal
-DESCRIPTION:主讲人: 高飞 清华大学；丁世谦 清华大学；孙
- 志远 清华大学；曹远胜 清华大学；施舒哲 清华大学；
- 王冲 清华大学\n\n论坛举行金锝青年学者颁奖并安排六场
- 学术报告，内容涵盖暗物质实验测量太阳中微子、原子
- 核测量时间、光调控物质状态、生物大分子集体行为非
- 平衡控制、核天体物理及莫尔超晶格量子物理等。
-LOCATION:物理楼/W101
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:★小能量尺度，大空间尺度----莫尔超晶格中的量
  子物理
 DTSTART;TZID=Asia/Shanghai:20261231T114100
@@ -3105,19 +3092,31 @@ DESCRIPTION:主讲人: 王冲 清华大学\n\n报告围绕莫尔超晶格
 LOCATION:物理楼/W101
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:★物理系金锝青年学者年度论坛
+DTSTART;TZID=Asia/Shanghai:20261231T095000
+DTEND;TZID=Asia/Shanghai:20261231T115900
+UID:e9596e12d164ceeb85adc606d72324c1@reportautocal
+DESCRIPTION:主讲人: 高飞 清华大学；丁世谦 清华大学；孙
+ 志远 清华大学；曹远胜 清华大学；施舒哲 清华大学；
+ 王冲 清华大学\n\n论坛包含六场学术报告，涵盖利用暗物
+ 质实验测量太阳中微子、原子核测时、光调控物质状态
+ 、生物大分子非平衡控制、天体核物理及莫尔超晶格量
+ 子物理等主题，并设致辞颁奖与茶歇。
+LOCATION:物理楼/W101
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Agent for Quantum Science
 DTSTART;TZID=Asia/Shanghai:20261230T160000
 DTEND;TZID=Asia/Shanghai:20261230T173000
 UID:55778f77aab578b2b2e137e02161fdaf@reportautocal
 DESCRIPTION:主讲人: Shixin Zhang 中国科学院物理研究所\n\n报
- 告介绍大语言模型智能体开展量子科学研究的三项工作
- ：在量子控制中，智能体设计的控制方案在里德堡原子
- 阵列与自旋链上超越解析及文献基线；在量子纠错中，
- 为每个qLDPC码自动编写搜索程序，填补25个开放距离区间
- 中的21个，并用Lean证明全部剪枝规则；在量子软件方面
- ，以递增的自主程度构建TensorCircuit-NG、TenCirPauli、TenCirLa
- b，并评测智能体使用这些库的能力，讨论智能体如何改
- 变优化对象、枚举方式与人类阅读内容。
+ 告介绍大语言模型智能体在量子科学中的三项工作：在
+ 量子控制中，智能体自动设计优于解析与文献基线的里
+ 德堡阵列与自旋链控制方案；在量子纠错中，为每个 qLDP
+ C 码编写专用搜索程序，填补 25 个未定距离区间中的 21 
+ 个，并用 Lean 证明剪枝规则；在量子软件中构建 TensorCirc
+ uit-NG 等工具库并评测智能体使用该工具库的能力，探讨
+ 智能体如何改变优化对象与科研流程。
 LOCATION:科学馆/322
 END:VEVENT
 BEGIN:VEVENT
@@ -3125,13 +3124,12 @@ SUMMARY:★二维材料中谷辅助的光与物质相互作用
 DTSTART;TZID=Asia/Shanghai:20261231T100000
 DTEND;TZID=Asia/Shanghai:20261231T120000
 UID:828720dd9c18d6eec6330d27f284587c@reportautocal
-DESCRIPTION:主讲人: 高炜博 南洋理工大学\n\n报告围绕二维
- 材料中谷自由度与光自旋、轨道角动量的耦合，介绍利
- 用中心对称超构结构保持近场光学自旋角动量并室温观
- 测谷霍尔效应，实现红外圆偏振光及轨道角动量光场电
- 学探测；以及在扭转双层碲化钼莫尔体系中用光翻转陈
- 铁磁序、全光调控拓扑不变量和可编程写入铁磁畴壁，
- 并讨论其在量子物理与信息器件中的应用潜力。
+DESCRIPTION:主讲人: 高炜博 南洋理工大学\n\n报告介绍二维
+ 材料中谷自由度与光自旋、轨道角动量的耦合，利用中
+ 心对称超构结构观测室温谷霍尔效应并实现红外圆偏振
+ 及轨道角动量光场探测；同时在扭转双层MoTe2莫尔体系中
+ 实现光控陈铁磁序与铁磁畴壁可编程写入，探讨其在量
+ 子物理与信息器件中的应用。
 LOCATION:物理楼/W105
 END:VEVENT
 END:VCALENDAR
