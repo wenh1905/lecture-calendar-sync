@@ -3092,4 +3092,17 @@ DESCRIPTION:主讲人: 高飞 清华大学；丁世谦 清华大学；孙
  以及莫尔超晶格中的量子物理等前沿课题作学术报告。
 LOCATION:物理楼/W101
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:★小能量尺度，大空间尺度----莫尔超晶格中的量
+ 子物理
+DTSTART;TZID=Asia/Shanghai:20261231T114100
+DTEND;TZID=Asia/Shanghai:20261231T115900
+UID:8093163f2ee5e524653cd6ec58a6e251@reportautocal
+DESCRIPTION:主讲人: 王冲 清华大学\n\n报告围绕莫尔超晶格
+ 中的量子物理展开，介绍通过转角或晶格失配构建周期
+ 性势场，调控电子能带结构，从而在低能尺度下涌现强
+ 关联、超导等新奇量子态，并讨论其空间尺度与能量尺
+ 度的关联。
+LOCATION:物理楼/W101
+END:VEVENT
 END:VCALENDAR
