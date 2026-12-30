@@ -3111,23 +3111,25 @@ DTEND;TZID=Asia/Shanghai:20261230T173000
 UID:55778f77aab578b2b2e137e02161fdaf@reportautocal
 DESCRIPTION:主讲人: 张世鑫 中国科学院物理研究所\n\n报告
  介绍大语言模型智能体在量子科学中的三项工作：在量
- 子控制中自动设计优于基线的控制方案；在量子纠错中
- 为qLDPC码编写搜索程序、缩小距离区间并用Lean证明剪枝
- 规则；在量子软件中构建并评测TensorCircuit-NG等工具库，
- 探讨智能体对科研流程的改变。
-LOCATION:杨振宁高等研究院/322
+ 子控制中利用保真度作为裁判设计优于基线的控制方案
+ ；在量子纠错中为qLDPC码自动编写搜索程序并证明剪枝规
+ 则；在量子软件中构建TensorCircuit-NG等工具并评测智能体
+ 使用能力。
+LOCATION:科学馆/322
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:★二维材料中谷辅助的光与物质相互作用
 DTSTART;TZID=Asia/Shanghai:20261231T100000
 DTEND;TZID=Asia/Shanghai:20261231T120000
 UID:828720dd9c18d6eec6330d27f284587c@reportautocal
-DESCRIPTION:主讲人: 高炜博 南洋理工大学\n\n报告聚焦二维
- 材料中谷自由度与光自旋、轨道角动量的耦合，介绍利
- 用中心对称超构结构在室温观测谷霍尔效应并实现红外
- 圆偏振及轨道角动量光场电学探测，以及在扭转双层碲
- 化钼莫尔体系中全光翻转陈铁磁序、调控拓扑不变量与
- 可编程写入铁磁畴壁的进展。
+DESCRIPTION:主讲人: 高炜博 南洋理工大学\n\n本报告介绍二
+ 维材料中谷自由度与光自旋、轨道角动量耦合的新进展
+ 。首先利用中心对称超构结构保持近场光学自旋角动量
+ ，在室温下观测谷霍尔效应，实现红外圆偏振光及携带
+ 轨道角动量光场的电学探测；其次在扭转双层碲化钼莫
+ 尔体系中利用光直接翻转陈铁磁序，实现拓扑不变量的
+ 全光调控与铁磁畴壁的可编程写入，并讨论其在量子物
+ 理与信息器件中的应用潜力。
 LOCATION:物理楼/W105
 END:VEVENT
 BEGIN:VEVENT
@@ -3135,11 +3137,12 @@ SUMMARY:How to measure transverse motions in large-scale structure
 DTSTART;TZID=Asia/Shanghai:20270105T140000
 DTEND;TZID=Asia/Shanghai:20270105T153000
 UID:dca162e791eb09d5f8967575566948a1@reportautocal
-DESCRIPTION:主讲人: 蔡彦川 爱丁堡大学\n\n报告介绍利用运
- 动大尺度结构引起的时变引力势对CMB光子能量的影响，
- 测量河外天体横向本动速度的方法，并结合SDSS、DESI Legac
- y Imaging Surveys与Planck、ACT数据给出探测结果，用于约束宇
- 宙学模型并在宇宙学尺度检验广义相对论。
+DESCRIPTION:主讲人: 蔡彦川 爱丁堡大学\n\n报告探讨大尺度
+ 结构中横向运动的测量。利用运动结构时变引力势改变
+ 宇宙微波背景光子能量的效应，结合SDSS、DESI Legacy Imaging
+  Surveys星系数据与Planck、ACT的CMB数据实现探测，为研究大
+ 尺度速度、限制宇宙学模型和检验广义相对论提供新窗
+ 口。
 LOCATION:物理楼/E225
 END:VEVENT
 END:VCALENDAR
