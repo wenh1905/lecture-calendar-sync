@@ -3137,12 +3137,13 @@ SUMMARY:How to measure transverse motions in large-scale structure
 DTSTART;TZID=Asia/Shanghai:20270105T140000
 DTEND;TZID=Asia/Shanghai:20270105T153000
 UID:dca162e791eb09d5f8967575566948a1@reportautocal
-DESCRIPTION:主讲人: 蔡彦川 爱丁堡大学\n\n报告探讨大尺度
- 结构中横向运动的测量。利用运动结构时变引力势改变
- 宇宙微波背景光子能量的效应，结合SDSS、DESI Legacy Imaging
-  Surveys星系数据与Planck、ACT的CMB数据实现探测，为研究大
- 尺度速度、限制宇宙学模型和检验广义相对论提供新窗
- 口。
+DESCRIPTION:主讲人: 蔡彦川 爱丁堡大学\n\n本报告聚焦宇宙
+ 大尺度结构中的横向本动速度测量。报告人介绍一种物
+ 理效应：运动结构随时间变化的引力势会改变穿过它的
+ 宇宙微波背景光子的能量；通过联合SDSS星系数据、DESI Le
+ gacy巡天成像数据与Planck、ACT的CMB数据，实现了对该效应
+ 的探测，为大尺度速度测量开辟新途径，并可用于检验
+ 宇宙学模型与广义相对论。
 LOCATION:物理楼/E225
 END:VEVENT
 END:VCALENDAR
